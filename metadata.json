@@ -1,0 +1,6 @@
+{
+  "name": "Sales Playbook",
+  "description": "An interactive sales enablement platform featuring real-world competencies, mentor insights, and AI-powered roleplay simulations with live coaching feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
